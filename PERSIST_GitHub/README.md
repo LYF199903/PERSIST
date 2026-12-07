@@ -1,15 +1,15 @@
-# PERSIST supplementary implementation
+# PERSIST
 
 This artifact accompanies *When Adversarial Evidence Is Partially Removed:
 Robust Targeted Transfer Attacks under Visual Token Compression*.
 
 <p align="center">
-  <a href="docs/figures/figure-3.pdf">
-    <img src="docs/figures/figure-3.png" width="600" alt="Figure 3. Retention-curve AUC for M-Attack and FOA under random, remove-high, and remove-low interventions.">
+  <a href="docs/figures/figure-4.png">
+    <img src="docs/figures/figure-4.png" width="960" alt="Figure 4. Overview of the PERSIST method.">
   </a>
 </p>
 
-**Figure 3.** Retention-curve AUC for M-Attack and FOA under matched-cardinality pixel-unit interventions.
+**Figure 4.** Overview of PERSIST.
 
 ## Paper configuration
 
