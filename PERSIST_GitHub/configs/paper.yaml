@@ -1,0 +1,26 @@
+seed: 2027
+image_size: 224
+epsilon: 0.06274509803921569  # 16 / 255
+step_size: 0.00392156862745098  # 1 / 255
+steps: 500
+grid_rows: 8
+grid_cols: 8
+endpoint_samples: 16
+endpoint_weight: 0.05
+partial_samples: 16
+retention_min: 0.125
+retention_max: 0.75
+tail_k: 4
+drpe_weight: 0.05
+spatial_modes: [uniform, block, dispersed]
+surrogates:
+  - model: ViT-B-16
+    pretrained: openai
+    weight: 0.3333333333333333
+  - model: ViT-B-32
+    pretrained: openai
+    weight: 0.3333333333333333
+  - model: ViT-g-14
+    pretrained: laion2b_s12b_b42k
+    weight: 0.3333333333333333
+

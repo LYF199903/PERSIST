@@ -1,0 +1,6 @@
+torch>=2.5,<3
+torchvision>=0.20,<1
+open_clip_torch>=2.30,<4
+Pillow>=10,<13
+PyYAML>=6,<7
+tqdm>=4.66,<5
