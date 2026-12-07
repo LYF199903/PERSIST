@@ -1,7 +1,7 @@
 # PERSIST
 
 This artifact accompanies *When Adversarial Evidence Is Partially Removed:
-Robust Targeted Transfer Attacks under Visual Token Compression*.
+Robust Targeted Transfer Attacks under Visual Token Compression*. This paper has been accepted by AAAI 2027.
 
 <p align="center">
   <a href="docs/figures/figure-4.png">
@@ -35,7 +35,6 @@ python -m persist.cli \
   --source path/to/source.png \
   --target path/to/target.png \
   --output outputs/example.png \
-  --seed 2027
 ```
 
 Model weights are downloaded by `open_clip_torch` on first use. To run a fixed
